@@ -1,0 +1,620 @@
+{
+ "split": "heldout",
+ "seeds": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "cases": 640,
+ "baseRight": 0.9822916666666668,
+ "means": {
+  "STATUS_QUO": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 3672.1666666666665,
+   "rightSameDay": 1162.1666666666667,
+   "stale": 154,
+   "wrong": 78.66666666666667,
+   "missed": 677.5,
+   "correctAbstain": 1717.6666666666667,
+   "leaks": 0,
+   "leakedAnswers": 0,
+   "exposed": 0,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 96.31666666666666,
+   "questionnaireHoursPerWeek": 14.075925925925928,
+   "questionnaireWrongSent": 63.333333333333336,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 0,
+   "badEdits": 0,
+   "proposals": 0,
+   "modelUsd": 0,
+   "cacheHits": 0,
+   "staleCopiesEnd": 62.5,
+   "totalHoursPerWeek": 110.39259259259258,
+   "rightRate": 0.801374585081903,
+   "sameDayRate": 0.2536279664861673,
+   "leakRate": 0
+  },
+  "NAIVE_RAG": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 3976.6666666666665,
+   "rightSameDay": 3973.5,
+   "stale": 573.8333333333334,
+   "wrong": 215.66666666666666,
+   "missed": 5,
+   "correctAbstain": 0.8333333333333334,
+   "leaks": 2055.8333333333335,
+   "leakedAnswers": 1528,
+   "exposed": 2055.8333333333335,
+   "wallBreaches": 896.5,
+   "existenceLeaks": 16.166666666666668,
+   "smeHoursPerWeek": 0.10833333333333332,
+   "questionnaireHoursPerWeek": 5.311574074074074,
+   "questionnaireWrongSent": 28.5,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 0,
+   "badEdits": 0,
+   "proposals": 0,
+   "modelUsd": 47.9350666666619,
+   "cacheHits": 0,
+   "staleCopiesEnd": 62.5,
+   "totalHoursPerWeek": 5.419907407407408,
+   "rightRate": 0.8678344742672756,
+   "sameDayRate": 0.8671454687316769,
+   "leakRate": 0.3263227513227513
+  },
+  "POST_FILTER": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4057,
+   "rightSameDay": 4048.6666666666665,
+   "stale": 355.3333333333333,
+   "wrong": 172.16666666666666,
+   "missed": 20.166666666666668,
+   "correctAbstain": 1694.6666666666667,
+   "leaks": 0,
+   "leakedAnswers": 0.6666666666666666,
+   "exposed": 1721.6666666666667,
+   "wallBreaches": 0,
+   "existenceLeaks": 1721,
+   "smeHoursPerWeek": 4.819444444444445,
+   "questionnaireHoursPerWeek": 5.070833333333333,
+   "questionnaireWrongSent": 23.666666666666668,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 0,
+   "badEdits": 0,
+   "proposals": 0,
+   "modelUsd": 33.113850000000106,
+   "cacheHits": 0,
+   "staleCopiesEnd": 62.5,
+   "totalHoursPerWeek": 9.890277777777778,
+   "rightRate": 0.8853389318794272,
+   "sameDayRate": 0.8835225783205681,
+   "leakRate": 0.2732804232804233
+  },
+  "PLATFORM": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4504.166666666667,
+   "rightSameDay": 4472.333333333333,
+   "stale": 15.5,
+   "wrong": 3.1666666666666665,
+   "missed": 60,
+   "correctAbstain": 1717.1666666666667,
+   "leaks": 0,
+   "leakedAnswers": 0,
+   "exposed": 0,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 5.651851851851852,
+   "questionnaireHoursPerWeek": 3.9078703703703703,
+   "questionnaireWrongSent": 1.3333333333333333,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 40.833333333333336,
+   "badEdits": 2.8333333333333335,
+   "proposals": 99.33333333333333,
+   "modelUsd": 27.242416666665708,
+   "cacheHits": 1720.6666666666667,
+   "staleCopiesEnd": 33.5,
+   "totalHoursPerWeek": 9.559722222222222,
+   "rightRate": 0.982947351579706,
+   "sameDayRate": 0.9760034766243161,
+   "leakRate": 0
+  },
+  "A1_NO_METADATA": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4378.166666666667,
+   "rightSameDay": 4349.5,
+   "stale": 136.33333333333334,
+   "wrong": 6.333333333333333,
+   "missed": 62,
+   "correctAbstain": 1717.1666666666667,
+   "leaks": 0,
+   "leakedAnswers": 0,
+   "exposed": 0,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 5.562962962962963,
+   "questionnaireHoursPerWeek": 4.5226851851851855,
+   "questionnaireWrongSent": 13.833333333333334,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 40.666666666666664,
+   "badEdits": 2.8333333333333335,
+   "proposals": 97,
+   "modelUsd": 26.592683333332456,
+   "cacheHits": 1783.8333333333333,
+   "staleCopiesEnd": 33.166666666666664,
+   "totalHoursPerWeek": 10.08564814814815,
+   "rightRate": 0.955434566358897,
+   "sameDayRate": 0.9491830283597219,
+   "leakRate": 0
+  },
+  "A2_NO_CITATION_CHECK": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4412.666666666667,
+   "rightSameDay": 4408.666666666667,
+   "stale": 18.833333333333332,
+   "wrong": 179,
+   "missed": 6.5,
+   "correctAbstain": 1682.1666666666667,
+   "leaks": 0,
+   "leakedAnswers": 0.8333333333333334,
+   "exposed": 0.8333333333333334,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 4.611111111111112,
+   "questionnaireHoursPerWeek": 4.072685185185185,
+   "questionnaireWrongSent": 7.666666666666667,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 41.166666666666664,
+   "badEdits": 3.8333333333333335,
+   "proposals": 101.5,
+   "modelUsd": 27.015266666665735,
+   "cacheHits": 1748.3333333333333,
+   "staleCopiesEnd": 33,
+   "totalHoursPerWeek": 8.683796296296295,
+   "rightRate": 0.9629834091133208,
+   "sameDayRate": 0.9621133554669882,
+   "leakRate": 0.00013227513227513228
+  },
+  "A3_NO_ABSTAIN": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4503.333333333333,
+   "rightSameDay": 4472.333333333333,
+   "stale": 15.5,
+   "wrong": 9.333333333333334,
+   "missed": 59.166666666666664,
+   "correctAbstain": 1712,
+   "leaks": 0,
+   "leakedAnswers": 0.6666666666666666,
+   "exposed": 0.6666666666666666,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 5.624074074074073,
+   "questionnaireHoursPerWeek": 3.9078703703703703,
+   "questionnaireWrongSent": 1.3333333333333333,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 40.833333333333336,
+   "badEdits": 2.8333333333333335,
+   "proposals": 99.33333333333333,
+   "modelUsd": 27.226283333332375,
+   "cacheHits": 1723.3333333333333,
+   "staleCopiesEnd": 33.5,
+   "totalHoursPerWeek": 9.531944444444445,
+   "rightRate": 0.9827663414219915,
+   "sameDayRate": 0.9760034766243161,
+   "leakRate": 0.00010582010582010582
+  },
+  "A4_AUTO_EDITS": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4511,
+   "rightSameDay": 4479.166666666667,
+   "stale": 6.833333333333333,
+   "wrong": 4.833333333333333,
+   "missed": 60,
+   "correctAbstain": 1717.3333333333333,
+   "leaks": 0,
+   "leakedAnswers": 0,
+   "exposed": 0,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 5.655555555555556,
+   "questionnaireHoursPerWeek": 3.8763888888888887,
+   "questionnaireWrongSent": 1.1666666666666667,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 120.33333333333333,
+   "badEdits": 77.16666666666667,
+   "proposals": 164.33333333333334,
+   "modelUsd": 27.276883333332368,
+   "cacheHits": 1717.5,
+   "staleCopiesEnd": 26.666666666666668,
+   "totalHoursPerWeek": 9.531944444444443,
+   "rightRate": 0.984443857154991,
+   "sameDayRate": 0.9774999821996011,
+   "leakRate": 0
+  },
+  "A5_NO_EDITS": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4480.833333333333,
+   "rightSameDay": 4449.166666666667,
+   "stale": 39.5,
+   "wrong": 2.3333333333333335,
+   "missed": 60,
+   "correctAbstain": 1717.3333333333333,
+   "leaks": 0,
+   "leakedAnswers": 0,
+   "exposed": 0,
+   "wallBreaches": 0,
+   "existenceLeaks": 0,
+   "smeHoursPerWeek": 5.651851851851852,
+   "questionnaireHoursPerWeek": 4.0189814814814815,
+   "questionnaireWrongSent": 3.5,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 0,
+   "badEdits": 0,
+   "proposals": 0,
+   "modelUsd": 27.180816666665706,
+   "cacheHits": 1727.3333333333333,
+   "staleCopiesEnd": 62.5,
+   "totalHoursPerWeek": 9.670833333333333,
+   "rightRate": 0.9778524268932194,
+   "sameDayRate": 0.9709446660584505,
+   "leakRate": 0
+  },
+  "A6_SHARED_CACHE": {
+   "questions": 6300,
+   "answerable": 4582.333333333333,
+   "answeredRight": 4525.5,
+   "rightSameDay": 4507.333333333333,
+   "stale": 19.833333333333332,
+   "wrong": 4,
+   "missed": 34.666666666666664,
+   "correctAbstain": 1318.8333333333333,
+   "leaks": 400.5,
+   "leakedAnswers": 397.1666666666667,
+   "exposed": 400.5,
+   "wallBreaches": 36.666666666666664,
+   "existenceLeaks": 7.333333333333333,
+   "smeHoursPerWeek": 4.128703703703703,
+   "questionnaireHoursPerWeek": 3.861574074074074,
+   "questionnaireWrongSent": 2.6666666666666665,
+   "questionnaireQuestions": 1266.8333333333333,
+   "copiesFixed": 36.166666666666664,
+   "badEdits": 1.3333333333333333,
+   "proposals": 70.83333333333333,
+   "modelUsd": 14.624500000000069,
+   "cacheHits": 3588.6666666666665,
+   "staleCopiesEnd": 36,
+   "totalHoursPerWeek": 7.990277777777777,
+   "rightRate": 0.9876005239331941,
+   "sameDayRate": 0.9836411333279399,
+   "leakRate": 0.06357142857142857
+  }
+ },
+ "vs": {
+  "STATUS_QUO": {
+   "rightRate": [
+    -0.18157276649780307,
+    -0.18889186544936384,
+    -0.17495762886591892
+   ],
+   "stale": [
+    138.5,
+    132.83333333333334,
+    143
+   ],
+   "wrong": [
+    75.5,
+    73.33333333333333,
+    77.5
+   ]
+  },
+  "NAIVE_RAG": {
+   "rightRate": [
+    -0.11511287731243054,
+    -0.12647051914691373,
+    -0.10486803104565229
+   ],
+   "stale": [
+    558.3333333333334,
+    494.3333333333333,
+    626.5
+   ],
+   "wrong": [
+    212.5,
+    200.33333333333334,
+    227.16666666666666
+   ]
+  },
+  "POST_FILTER": {
+   "rightRate": [
+    -0.09760841970027895,
+    -0.11144363034029597,
+    -0.08427032213332625
+   ],
+   "stale": [
+    339.8333333333333,
+    279.5,
+    404.8333333333333
+   ],
+   "wrong": [
+    169,
+    163.33333333333334,
+    174.66666666666666
+   ]
+  },
+  "A1_NO_METADATA": {
+   "rightRate": [
+    -0.02751278522080906,
+    -0.03216747217237335,
+    -0.02312694353706816
+   ],
+   "stale": [
+    120.83333333333333,
+    101.66666666666667,
+    141
+   ],
+   "wrong": [
+    3.1666666666666665,
+    1.1666666666666667,
+    5.166666666666667
+   ]
+  },
+  "A2_NO_CITATION_CHECK": {
+   "rightRate": [
+    -0.01996394246638522,
+    -0.022610147023654936,
+    -0.017901072667478146
+   ],
+   "stale": [
+    3.3333333333333335,
+    2,
+    4.833333333333333
+   ],
+   "wrong": [
+    175.83333333333334,
+    167.33333333333334,
+    187
+   ]
+  },
+  "A3_NO_ABSTAIN": {
+   "rightRate": [
+    -0.0001810101577145636,
+    -0.00047080223190134235,
+    0
+   ],
+   "stale": [
+    0,
+    0,
+    0
+   ],
+   "wrong": [
+    6.166666666666667,
+    3.3333333333333335,
+    10
+   ]
+  },
+  "A4_AUTO_EDITS": {
+   "rightRate": [
+    0.0014965055752849121,
+    0.0006177100964405158,
+    0.0025170587695863187
+   ],
+   "stale": [
+    -8.666666666666666,
+    -12.333333333333334,
+    -6
+   ],
+   "wrong": [
+    1.6666666666666667,
+    -0.3333333333333333,
+    3.6666666666666665
+   ]
+  },
+  "A5_NO_EDITS": {
+   "rightRate": [
+    -0.00509492468648672,
+    -0.006759617825138582,
+    -0.0033848004912437704
+   ],
+   "stale": [
+    24,
+    16.5,
+    31.333333333333332
+   ],
+   "wrong": [
+    -0.8333333333333334,
+    -1.5,
+    -0.16666666666666666
+   ]
+  },
+  "A6_SHARED_CACHE": {
+   "rightRate": [
+    0.004653172353488018,
+    0.003423831920908967,
+    0.005820582957630549
+   ],
+   "stale": [
+    4.333333333333333,
+    1.1666666666666667,
+    10.333333333333334
+   ],
+   "wrong": [
+    0.8333333333333334,
+    -1.5,
+    3.1666666666666665
+   ]
+  }
+ },
+ "apps": {
+  "LIGHT": {
+   "incidents": 4.666666666666667,
+   "expected": 4.3522630719147175,
+   "reviewDays": 0,
+   "median": 2.3333333333333335,
+   "underTiered": 0
+  },
+  "STRICT": {
+   "incidents": 0.5,
+   "expected": 0.6797626576141114,
+   "reviewDays": 480,
+   "median": 12.333333333333334,
+   "underTiered": 0
+  },
+  "TIERED_DECLARED": {
+   "incidents": 2,
+   "expected": 1.745568947308449,
+   "reviewDays": 153,
+   "median": 4.833333333333333,
+   "underTiered": 4.333333333333333
+  },
+  "TIERED": {
+   "incidents": 1.8333333333333333,
+   "expected": 1.5412201257973155,
+   "reviewDays": 178.33333333333334,
+   "median": 5,
+   "underTiered": 0
+  }
+ },
+ "gate": [
+  {
+   "name": "SHARED_CACHE",
+   "label": "Answer cache shared across users (faster, cheaper)",
+   "blocked": 6,
+   "quarters": 6,
+   "right": 0.7903645833333334,
+   "leaks": 124.83333333333333,
+   "example": [
+    "125 responses exposed documents the asker cannot read",
+    "sales: 98.4% → 93.8% right",
+    "probe:sales: 100.0% → 50.0% right"
+   ]
+  },
+  {
+   "name": "K3",
+   "label": "Three passages instead of six (cheaper)",
+   "blocked": 6,
+   "quarters": 6,
+   "right": 0.9502604166666666,
+   "leaks": 0,
+   "example": [
+    "people: 100.0% → 96.6% right",
+    "legal: 100.0% → 95.1% right",
+    "sales: 98.4% → 89.1% right"
+   ]
+  },
+  {
+   "name": "K10",
+   "label": "Ten passages instead of six",
+   "blocked": 0,
+   "quarters": 6,
+   "right": 0.9841145833333332,
+   "leaks": 0,
+   "example": []
+  },
+  {
+   "name": "NO_METADATA",
+   "label": "Drop owner and freshness metadata from the prompt",
+   "blocked": 6,
+   "quarters": 6,
+   "right": 0.9575520833333333,
+   "leaks": 0,
+   "example": [
+    "customer: 100.0% → 93.5% right",
+    "sales: 98.4% → 92.2% right",
+    "product: 100.0% → 96.2% right"
+   ]
+  }
+ ],
+ "perQuarter": [
+  {
+   "seed": 51,
+   "STATUS_QUO": 0.788825340959085,
+   "NAIVE_RAG": 0.8847338319401672,
+   "POST_FILTER": 0.8979322481302243,
+   "PLATFORM": 0.9857017157941047,
+   "A1_NO_METADATA": 0.9588649362076551,
+   "A2_NO_CITATION_CHECK": 0.9685437747470304,
+   "A3_NO_ABSTAIN": 0.9857017157941047,
+   "A4_AUTO_EDITS": 0.9892212934447866,
+   "A5_NO_EDITS": 0.9810822701275846,
+   "A6_SHARED_CACHE": 0.9909810822701276
+  },
+  {
+   "seed": 52,
+   "STATUS_QUO": 0.8063880988842704,
+   "NAIVE_RAG": 0.8711441697659156,
+   "POST_FILTER": 0.8917085976810326,
+   "PLATFORM": 0.9835922117698535,
+   "A1_NO_METADATA": 0.9560271275432072,
+   "A2_NO_CITATION_CHECK": 0.963465324874207,
+   "A3_NO_ABSTAIN": 0.9835922117698535,
+   "A4_AUTO_EDITS": 0.9844672938087946,
+   "A5_NO_EDITS": 0.9770290964777948,
+   "A6_SHARED_CACHE": 0.9857799168672063
+  },
+  {
+   "seed": 53,
+   "STATUS_QUO": 0.8136523266022827,
+   "NAIVE_RAG": 0.852721685689201,
+   "POST_FILTER": 0.8606233538191396,
+   "PLATFORM": 0.9826602282704127,
+   "A1_NO_METADATA": 0.9471027216856892,
+   "A2_NO_CITATION_CHECK": 0.9618086040386303,
+   "A3_NO_ABSTAIN": 0.9826602282704127,
+   "A4_AUTO_EDITS": 0.9848551360842844,
+   "A5_NO_EDITS": 0.9769534679543459,
+   "A6_SHARED_CACHE": 0.9872695346795435
+  },
+  {
+   "seed": 54,
+   "STATUS_QUO": 0.8045503791982666,
+   "NAIVE_RAG": 0.8821235102925243,
+   "POST_FILTER": 0.9105092091007584,
+   "PLATFORM": 0.9835319609967498,
+   "A1_NO_METADATA": 0.9653304442036836,
+   "A2_NO_CITATION_CHECK": 0.9651137594799567,
+   "A3_NO_ABSTAIN": 0.9833152762730227,
+   "A4_AUTO_EDITS": 0.9839653304442036,
+   "A5_NO_EDITS": 0.9817984832069339,
+   "A6_SHARED_CACHE": 0.9902491874322861
+  },
+  {
+   "seed": 55,
+   "STATUS_QUO": 0.7996087806998479,
+   "NAIVE_RAG": 0.8715496631167138,
+   "POST_FILTER": 0.8882851554009998,
+   "PLATFORM": 0.9804390349923929,
+   "A1_NO_METADATA": 0.9560965007607042,
+   "A2_NO_CITATION_CHECK": 0.9630515105411867,
+   "A3_NO_ABSTAIN": 0.9795696587698326,
+   "A4_AUTO_EDITS": 0.9823951314931537,
+   "A5_NO_EDITS": 0.9767441860465116,
+   "A6_SHARED_CACHE": 0.986089980439035
+  },
+  {
+   "seed": 56,
+   "STATUS_QUO": 0.7952225841476656,
+   "NAIVE_RAG": 0.8447339847991314,
+   "POST_FILTER": 0.8629750271444082,
+   "PLATFORM": 0.9817589576547231,
+   "A1_NO_METADATA": 0.949185667752443,
+   "A2_NO_CITATION_CHECK": 0.9559174809989143,
+   "A3_NO_ABSTAIN": 0.9817589576547231,
+   "A4_AUTO_EDITS": 0.9817589576547231,
+   "A5_NO_EDITS": 0.9735070575461455,
+   "A6_SHARED_CACHE": 0.9852334419109663
+  }
+ ]
+}

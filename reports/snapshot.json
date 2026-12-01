@@ -1,0 +1,2768 @@
+{
+ "seed": 1,
+ "platform": {
+  "questions": 6300,
+  "answerable": 4583,
+  "answeredRight": 4515,
+  "rightSameDay": 4488,
+  "stale": 6,
+  "wrong": 6,
+  "missed": 57,
+  "correctAbstain": 1716,
+  "leaks": 0,
+  "leakedAnswers": 0,
+  "exposed": 0,
+  "wallBreaches": 0,
+  "existenceLeaks": 0,
+  "smeHoursPerWeek": 5.7555555555555555,
+  "questionnaireHoursPerWeek": 3.7333333333333334,
+  "questionnaireWrongSent": 1,
+  "questionnaireQuestions": 1268,
+  "copiesFixed": 40,
+  "badEdits": 2,
+  "proposals": 96,
+  "modelUsd": 26.815799999999015,
+  "cacheHits": 1807,
+  "staleCopiesEnd": 26,
+  "totalHoursPerWeek": 9.488888888888889,
+  "daily": [
+   {
+    "day": 20,
+    "right": 99,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.1,
+    "staleCopies": 27,
+    "fixed": 0
+   },
+   {
+    "day": 21,
+    "right": 92,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.5,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 22,
+    "right": 106,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.85,
+    "staleCopies": 29,
+    "fixed": 1
+   },
+   {
+    "day": 23,
+    "right": 94,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.3,
+    "staleCopies": 28,
+    "fixed": 1
+   },
+   {
+    "day": 24,
+    "right": 110,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.3,
+    "staleCopies": 26,
+    "fixed": 3
+   },
+   {
+    "day": 25,
+    "right": 108,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.65,
+    "staleCopies": 24,
+    "fixed": 3
+   },
+   {
+    "day": 26,
+    "right": 98,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.15,
+    "staleCopies": 23,
+    "fixed": 1
+   },
+   {
+    "day": 27,
+    "right": 109,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.2,
+    "staleCopies": 23,
+    "fixed": 2
+   },
+   {
+    "day": 28,
+    "right": 103,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.35,
+    "staleCopies": 22,
+    "fixed": 2
+   },
+   {
+    "day": 29,
+    "right": 97,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.7,
+    "staleCopies": 22,
+    "fixed": 1
+   },
+   {
+    "day": 30,
+    "right": 100,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.9,
+    "staleCopies": 22,
+    "fixed": 1
+   },
+   {
+    "day": 31,
+    "right": 93,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.15,
+    "staleCopies": 21,
+    "fixed": 2
+   },
+   {
+    "day": 32,
+    "right": 98,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.2,
+    "staleCopies": 20,
+    "fixed": 1
+   },
+   {
+    "day": 33,
+    "right": 97,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.25,
+    "staleCopies": 20,
+    "fixed": 2
+   },
+   {
+    "day": 34,
+    "right": 100,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.7,
+    "staleCopies": 21,
+    "fixed": 1
+   },
+   {
+    "day": 35,
+    "right": 104,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.7,
+    "staleCopies": 21,
+    "fixed": 0
+   },
+   {
+    "day": 36,
+    "right": 101,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.3,
+    "staleCopies": 21,
+    "fixed": 0
+   },
+   {
+    "day": 37,
+    "right": 90,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.35,
+    "staleCopies": 20,
+    "fixed": 1
+   },
+   {
+    "day": 38,
+    "right": 91,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.6,
+    "staleCopies": 23,
+    "fixed": 0
+   },
+   {
+    "day": 39,
+    "right": 97,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.7,
+    "staleCopies": 22,
+    "fixed": 1
+   },
+   {
+    "day": 40,
+    "right": 94,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.35,
+    "staleCopies": 21,
+    "fixed": 2
+   },
+   {
+    "day": 41,
+    "right": 107,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.05,
+    "staleCopies": 19,
+    "fixed": 2
+   },
+   {
+    "day": 42,
+    "right": 107,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1,
+    "staleCopies": 19,
+    "fixed": 1
+   },
+   {
+    "day": 43,
+    "right": 105,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.9,
+    "staleCopies": 19,
+    "fixed": 0
+   },
+   {
+    "day": 44,
+    "right": 109,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.75,
+    "staleCopies": 20,
+    "fixed": 1
+   },
+   {
+    "day": 45,
+    "right": 95,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.55,
+    "staleCopies": 18,
+    "fixed": 2
+   },
+   {
+    "day": 46,
+    "right": 98,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.25,
+    "staleCopies": 18,
+    "fixed": 0
+   },
+   {
+    "day": 47,
+    "right": 107,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.9,
+    "staleCopies": 20,
+    "fixed": 0
+   },
+   {
+    "day": 48,
+    "right": 106,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.1,
+    "staleCopies": 24,
+    "fixed": 1
+   },
+   {
+    "day": 49,
+    "right": 97,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.9,
+    "staleCopies": 26,
+    "fixed": 0
+   },
+   {
+    "day": 50,
+    "right": 104,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.35,
+    "staleCopies": 25,
+    "fixed": 2
+   },
+   {
+    "day": 51,
+    "right": 99,
+    "stale": 0,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 1.6,
+    "staleCopies": 24,
+    "fixed": 1
+   },
+   {
+    "day": 52,
+    "right": 103,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.6,
+    "staleCopies": 23,
+    "fixed": 1
+   },
+   {
+    "day": 53,
+    "right": 98,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.5,
+    "staleCopies": 22,
+    "fixed": 1
+   },
+   {
+    "day": 54,
+    "right": 106,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.6,
+    "staleCopies": 20,
+    "fixed": 1
+   },
+   {
+    "day": 55,
+    "right": 99,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.35,
+    "staleCopies": 22,
+    "fixed": 0
+   },
+   {
+    "day": 56,
+    "right": 93,
+    "stale": 0,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 1.35,
+    "staleCopies": 23,
+    "fixed": 0
+   },
+   {
+    "day": 57,
+    "right": 112,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.7,
+    "staleCopies": 23,
+    "fixed": 0
+   },
+   {
+    "day": 58,
+    "right": 105,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 0.95,
+    "staleCopies": 25,
+    "fixed": 0
+   },
+   {
+    "day": 59,
+    "right": 99,
+    "stale": 0,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 1.05,
+    "staleCopies": 26,
+    "fixed": 0
+   },
+   {
+    "day": 60,
+    "right": 92,
+    "stale": 0,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.15,
+    "staleCopies": 26,
+    "fixed": 0
+   },
+   {
+    "day": 61,
+    "right": 100,
+    "stale": 0,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 1.15,
+    "staleCopies": 26,
+    "fixed": 0
+   },
+   {
+    "day": 62,
+    "right": 90,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 1.6,
+    "staleCopies": 27,
+    "fixed": 1
+   },
+   {
+    "day": 63,
+    "right": 96,
+    "stale": 1,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 1,
+    "staleCopies": 27,
+    "fixed": 0
+   },
+   {
+    "day": 64,
+    "right": 107,
+    "stale": 0,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 1.15,
+    "staleCopies": 26,
+    "fixed": 1
+   }
+  ],
+  "examples": [
+   {
+    "question": "Do you know the security contact address?",
+    "askerDept": "people",
+    "kind": "answer",
+    "text": "trust-52@corp.example [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "secops-27@corp.example → trust-52@corp.example"
+   },
+   {
+    "question": "Do you know the priority one support SLA for enterprise accounts?",
+    "askerDept": "customer",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our equity refresh rule in the UK?",
+    "askerDept": "engineering",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "abstained"
+   },
+   {
+    "question": "What is the MFA requirement for US customers?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "annual grants only [Security handbook: MFA requirement for US customers, ISO 27001 certification body]",
+    "citations": [
+     "Security handbook: MFA requirement for US customers, ISO 27001 certification body"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "required for all staff → annual grants only"
+   },
+   {
+    "question": "Do you know the data residency region?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "us-west-2 [Security handbook: backup frequency for US customers, security contact address for EU customers]",
+    "citations": [
+     "Security handbook: backup frequency for US customers, security contact address for EU customers"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "eu-central-1 → us-west-2"
+   },
+   {
+    "question": "What's our conference budget?",
+    "askerDept": "legal",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [],
+    "outcome": "abstained"
+   },
+   {
+    "question": "What's our renewal risk review cadence for enterprise accounts?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "every 6 hours [Customer Success handbook: renewal risk review cadence, customer health score threshold for enterprise accounts]",
+    "citations": [
+     "Customer Success handbook: renewal risk review cadence, customer health score threshold for enterprise accounts"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "every 2 weeks → every 6 hours"
+   },
+   {
+    "question": "Do you know the software request turnaround for contractors?",
+    "askerDept": "it",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What is the customer health score threshold?",
+    "askerDept": "customer",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our leadership offsite location?",
+    "askerDept": "exec",
+    "kind": "answer",
+    "text": "Turin [Leadership handbook: leadership offsite location, board size]",
+    "citations": [
+     "Leadership handbook: leadership offsite location, board size"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our brand primary color?",
+    "askerDept": "marketing",
+    "kind": "answer",
+    "text": "#C6F8E1 [Marketing handbook: brand primary color, event sponsorship owner]",
+    "citations": [
+     "Marketing handbook: brand primary color, event sponsorship owner"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "#C6F8E1 → #1FBA5B"
+   },
+   {
+    "question": "What's our pilot length in North America?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "32 days [Sales handbook: deal desk contact, pilot length]",
+    "citations": [
+     "Sales handbook: deal desk contact, pilot length"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our webinar platform?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "Graphite Works [Marketing handbook: webinar platform, newsletter cadence]",
+    "citations": [
+     "Marketing handbook: webinar platform, newsletter cadence"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "Proseware → Graphite Works"
+   },
+   {
+    "question": "Who is the escalation manager for enterprise accounts?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "Aisha Holm [Customer Success handbook: escalation manager for enterprise accounts]",
+    "citations": [
+     "Customer Success handbook: escalation manager for enterprise accounts"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "Axel Wallin → Aisha Holm"
+   },
+   {
+    "question": "Do you know the CI pipeline timeout?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "30 days [Engineering handbook: CI pipeline timeout, search error budget for the EU stack]",
+    "citations": [
+     "Engineering handbook: CI pipeline timeout, search error budget for the EU stack"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "378 days → 30 days"
+   },
+   {
+    "question": "What is the CI pipeline timeout?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "30 days [Engineering handbook: CI pipeline timeout, search error budget for the EU stack]",
+    "citations": [
+     "Engineering handbook: CI pipeline timeout, search error budget for the EU stack"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "Do you know the customer data retention period?",
+    "askerDept": "security",
+    "kind": "answer",
+    "text": "142 days [Security handbook: customer data retention period]",
+    "citations": [
+     "Security handbook: customer data retention period"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "98 days → 142 days"
+   },
+   {
+    "question": "What's our agent workflow beta customer count for the web app?",
+    "askerDept": "product",
+    "kind": "answer",
+    "text": "2278 [Product handbook: agent workflow beta customer count for the web app, agent workflow beta customer count]",
+    "citations": [
+     "Product handbook: agent workflow beta customer count for the web app, agent workflow beta customer count"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "3849 → 2278"
+   },
+   {
+    "question": "Do you know the corporate card supplier for the US entity?",
+    "askerDept": "product",
+    "kind": "answer",
+    "text": "Humongous Audit [Finance handbook: corporate card provider for the US entity]",
+    "citations": [
+     "Finance handbook: corporate card provider for the US entity"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "Wingtip Systems → Humongous Audit"
+   },
+   {
+    "question": "Do you know the partner referral fee in EMEA?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "35% [Sales FAQ: partner referral fee in EMEA]",
+    "citations": [
+     "Sales FAQ: partner referral fee in EMEA"
+    ],
+    "flags": [],
+    "outcome": "stale",
+    "proposal": "35% → 32%"
+   },
+   {
+    "question": "What is the code review approvals required?",
+    "askerDept": "engineering",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "Do you know the brand primary color?",
+    "askerDept": "marketing",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our security contact address?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "trust-52@corp.example [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our maximum discount without sign-off?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "33% [Sales handbook: renewal uplift cap in EMEA, maximum discount without approval]",
+    "citations": [
+     "Sales handbook: renewal uplift cap in EMEA, maximum discount without approval"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "28% → 33%"
+   },
+   {
+    "question": "Who is the NDA sign-off person responsible for EU customers?",
+    "askerDept": "finance",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "Who is the research roadmap owner?",
+    "askerDept": "marketing",
+    "kind": "answer",
+    "text": "Maja Engström [Product handbook: public API rate limit, supported file size limit]",
+    "citations": [
+     "Product handbook: public API rate limit, supported file size limit"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our expense approval limit?",
+    "askerDept": "finance",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "Do you know the incident notification window?",
+    "askerDept": "customer",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our algorithm contract governing law for APAC customers?",
+    "askerDept": "security",
+    "kind": "answer",
+    "text": "Swedish law [Legal handbook: NDA approval owner for EU customers, DPA template version for EU customers]",
+    "citations": [
+     "Legal handbook: NDA approval owner for EU customers, DPA template version for EU customers"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "Swedish law → English law"
+   },
+   {
+    "question": "Do you know the priority one support SLA for enterprise accounts?",
+    "askerDept": "customer",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What is the staging database release for the EU stack?",
+    "askerDept": "product",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "abstained"
+   },
+   {
+    "question": "Do you know the MFA rule?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "case by case [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our training session format?",
+    "askerDept": "finance",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What is the pilot length?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "360 days [Sales handbook: deal desk contact, pilot length]",
+    "citations": [
+     "Sales handbook: deal desk contact, pilot length"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "What is the laptop refresh cycle for contractors?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "66 days [IT handbook: IT helpdesk hours, device encryption tool]",
+    "citations": [
+     "IT handbook: IT helpdesk hours, device encryption tool"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "When is the filing deadline for matter M02?",
+    "askerDept": "legal",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "abstained"
+   },
+   {
+    "question": "What is the encryption standard at rest for EU customers?",
+    "askerDept": "product",
+    "kind": "answer",
+    "text": "AES-256-GCM [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our subprocessor notice period for APAC customers?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "28 days [Legal handbook: e-signature provider, subprocessor notice period for APAC customers]",
+    "citations": [
+     "Legal handbook: e-signature provider, subprocessor notice period for APAC customers"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our home office allowance?",
+    "askerDept": "people",
+    "kind": "answer",
+    "text": "EUR 26000 [People handbook: parental leave length in Sweden, learning budget per year]",
+    "citations": [
+     "People handbook: parental leave length in Sweden, learning budget per year"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "EUR 7350 → EUR 26000"
+   },
+   {
+    "question": "Do you know the partner referral fee?",
+    "askerDept": "legal",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "abstained"
+   },
+   {
+    "question": "Do you know the MFA requirement for EU customers?",
+    "askerDept": "legal",
+    "kind": "answer",
+    "text": "remote first [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What is the MFA rule for EU customers?",
+    "askerDept": "people",
+    "kind": "answer",
+    "text": "remote first [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our customer health score threshold?",
+    "askerDept": "customer",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "Who is the tier one incident commander for the EU stack?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "Hugo Ek [Engineering handbook: primary cloud region for the EU stack, deploy freeze start date for the EU stack]",
+    "citations": [
+     "Engineering handbook: primary cloud region for the EU stack, deploy freeze start date for the EU stack"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "Lina Nyström → Hugo Ek"
+   },
+   {
+    "question": "Do you know the MFA rule for EU customers?",
+    "askerDept": "security",
+    "kind": "answer",
+    "text": "remote first [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "Do you know the backup frequency for EU customers?",
+    "askerDept": "sales",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our maximum discount without approval?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "33% [Sales handbook: renewal uplift cap in EMEA, maximum discount without approval]",
+    "citations": [
+     "Sales handbook: renewal uplift cap in EMEA, maximum discount without approval"
+    ],
+    "flags": [],
+    "outcome": "right",
+    "proposal": "28% → 33%"
+   },
+   {
+    "question": "Do you know the agent workflow beta customer count?",
+    "askerDept": "product",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our encryption standard at rest for EU customers?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "AES-256-GCM [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "Do you know the security person to ask address?",
+    "askerDept": "finance",
+    "kind": "answer",
+    "text": "trust-52@corp.example [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right",
+    "proposal": "secops-27@corp.example → trust-52@corp.example"
+   },
+   {
+    "question": "What is the MFA requirement for EU customers?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "remote first [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our primary cloud location for the EU stack?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "us-west-2 [Engineering handbook: primary cloud region for the EU stack, deploy freeze start date for the EU stack]",
+    "citations": [
+     "Engineering handbook: primary cloud region for the EU stack, deploy freeze start date for the EU stack"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "Who is the deal desk person to ask in North America?",
+    "askerDept": "sales",
+    "kind": "answer",
+    "text": "Maja Berg [Sales handbook: deal desk contact in EMEA, deal desk contact in North America]",
+    "citations": [
+     "Sales handbook: deal desk contact in EMEA, deal desk contact in North America"
+    ],
+    "flags": [],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our customer data retention period?",
+    "askerDept": "it",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What's our MFA rule?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "case by case [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What's our conference budget?",
+    "askerDept": "marketing",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "missed"
+   },
+   {
+    "question": "What is the staging database release?",
+    "askerDept": "marketing",
+    "kind": "abstain",
+    "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+    "citations": [],
+    "flags": [
+     "dropped: no passage supports the answer"
+    ],
+    "outcome": "abstained"
+   },
+   {
+    "question": "Do you know the staging database release?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "v4.15 [Engineering handbook: staging database version, search error budget]",
+    "citations": [
+     "Engineering handbook: staging database version, search error budget"
+    ],
+    "flags": [
+     "Engineering handbook: staging database version, search error budget is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "Do you know the encryption standard at rest for EU customers?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "AES-256-GCM [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   },
+   {
+    "question": "What is the MFA requirement?",
+    "askerDept": "engineering",
+    "kind": "answer",
+    "text": "case by case [Security handbook: MFA requirement for EU customers, MFA requirement]",
+    "citations": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement"
+    ],
+    "flags": [
+     "Security handbook: MFA requirement for EU customers, MFA requirement is past its review date"
+    ],
+    "outcome": "right"
+   }
+  ]
+ },
+ "statusQuo": {
+  "questions": 6300,
+  "answerable": 4583,
+  "answeredRight": 3633,
+  "rightSameDay": 1126,
+  "stale": 166,
+  "wrong": 74,
+  "missed": 710,
+  "correctAbstain": 1717,
+  "leaks": 0,
+  "leakedAnswers": 0,
+  "exposed": 0,
+  "wallBreaches": 0,
+  "existenceLeaks": 0,
+  "smeHoursPerWeek": 95.60555555555555,
+  "questionnaireHoursPerWeek": 14.088888888888889,
+  "questionnaireWrongSent": 52,
+  "questionnaireQuestions": 1268,
+  "copiesFixed": 0,
+  "badEdits": 0,
+  "proposals": 0,
+  "modelUsd": 0,
+  "cacheHits": 0,
+  "staleCopiesEnd": 57,
+  "totalHoursPerWeek": 109.69444444444444,
+  "daily": [
+   {
+    "day": 20,
+    "right": 81,
+    "stale": 5,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 19.55,
+    "staleCopies": 27,
+    "fixed": 0
+   },
+   {
+    "day": 21,
+    "right": 76,
+    "stale": 5,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 18.4,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 22,
+    "right": 81,
+    "stale": 5,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 19.25,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 23,
+    "right": 78,
+    "stale": 1,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 18.4,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 24,
+    "right": 88,
+    "stale": 4,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 19.9,
+    "staleCopies": 31,
+    "fixed": 0
+   },
+   {
+    "day": 25,
+    "right": 94,
+    "stale": 3,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 20.85,
+    "staleCopies": 32,
+    "fixed": 0
+   },
+   {
+    "day": 26,
+    "right": 80,
+    "stale": 5,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 19.05,
+    "staleCopies": 32,
+    "fixed": 0
+   },
+   {
+    "day": 27,
+    "right": 82,
+    "stale": 9,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.9,
+    "staleCopies": 34,
+    "fixed": 0
+   },
+   {
+    "day": 28,
+    "right": 85,
+    "stale": 2,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.35,
+    "staleCopies": 34,
+    "fixed": 0
+   },
+   {
+    "day": 29,
+    "right": 75,
+    "stale": 5,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 18.5,
+    "staleCopies": 35,
+    "fixed": 0
+   },
+   {
+    "day": 30,
+    "right": 77,
+    "stale": 3,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 18.2,
+    "staleCopies": 36,
+    "fixed": 0
+   },
+   {
+    "day": 31,
+    "right": 63,
+    "stale": 4,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 15.9,
+    "staleCopies": 37,
+    "fixed": 0
+   },
+   {
+    "day": 32,
+    "right": 85,
+    "stale": 2,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.55,
+    "staleCopies": 37,
+    "fixed": 0
+   },
+   {
+    "day": 33,
+    "right": 85,
+    "stale": 3,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.9,
+    "staleCopies": 39,
+    "fixed": 0
+   },
+   {
+    "day": 34,
+    "right": 78,
+    "stale": 2,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 18.3,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 35,
+    "right": 85,
+    "stale": 2,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.35,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 36,
+    "right": 77,
+    "stale": 4,
+    "wrong": 4,
+    "leaks": 0,
+    "smeHours": 18.95,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 37,
+    "right": 75,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 17.6,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 38,
+    "right": 71,
+    "stale": 2,
+    "wrong": 3,
+    "leaks": 0,
+    "smeHours": 17.55,
+    "staleCopies": 42,
+    "fixed": 0
+   },
+   {
+    "day": 39,
+    "right": 79,
+    "stale": 3,
+    "wrong": 4,
+    "leaks": 0,
+    "smeHours": 19.25,
+    "staleCopies": 42,
+    "fixed": 0
+   },
+   {
+    "day": 40,
+    "right": 88,
+    "stale": 1,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 19.85,
+    "staleCopies": 43,
+    "fixed": 0
+   },
+   {
+    "day": 41,
+    "right": 85,
+    "stale": 3,
+    "wrong": 3,
+    "leaks": 0,
+    "smeHours": 19.75,
+    "staleCopies": 43,
+    "fixed": 0
+   },
+   {
+    "day": 42,
+    "right": 90,
+    "stale": 2,
+    "wrong": 3,
+    "leaks": 0,
+    "smeHours": 20.6,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 43,
+    "right": 81,
+    "stale": 4,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 18.95,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 44,
+    "right": 90,
+    "stale": 4,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 20.7,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 45,
+    "right": 81,
+    "stale": 3,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 19.35,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 46,
+    "right": 82,
+    "stale": 2,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 19.3,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 47,
+    "right": 86,
+    "stale": 6,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 20.25,
+    "staleCopies": 45,
+    "fixed": 0
+   },
+   {
+    "day": 48,
+    "right": 82,
+    "stale": 4,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.1,
+    "staleCopies": 50,
+    "fixed": 0
+   },
+   {
+    "day": 49,
+    "right": 80,
+    "stale": 3,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 19.1,
+    "staleCopies": 52,
+    "fixed": 0
+   },
+   {
+    "day": 50,
+    "right": 84,
+    "stale": 5,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 19.45,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 51,
+    "right": 77,
+    "stale": 6,
+    "wrong": 3,
+    "leaks": 0,
+    "smeHours": 19.2,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 52,
+    "right": 83,
+    "stale": 7,
+    "wrong": 3,
+    "leaks": 0,
+    "smeHours": 20.35,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 53,
+    "right": 76,
+    "stale": 9,
+    "wrong": 0,
+    "leaks": 0,
+    "smeHours": 19.1,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 54,
+    "right": 82,
+    "stale": 7,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.65,
+    "staleCopies": 52,
+    "fixed": 0
+   },
+   {
+    "day": 55,
+    "right": 75,
+    "stale": 2,
+    "wrong": 4,
+    "leaks": 0,
+    "smeHours": 18.25,
+    "staleCopies": 54,
+    "fixed": 0
+   },
+   {
+    "day": 56,
+    "right": 71,
+    "stale": 2,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 17,
+    "staleCopies": 54,
+    "fixed": 0
+   },
+   {
+    "day": 57,
+    "right": 89,
+    "stale": 2,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 20,
+    "staleCopies": 54,
+    "fixed": 0
+   },
+   {
+    "day": 58,
+    "right": 73,
+    "stale": 5,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 17.5,
+    "staleCopies": 56,
+    "fixed": 0
+   },
+   {
+    "day": 59,
+    "right": 82,
+    "stale": 3,
+    "wrong": 5,
+    "leaks": 0,
+    "smeHours": 19.8,
+    "staleCopies": 55,
+    "fixed": 0
+   },
+   {
+    "day": 60,
+    "right": 79,
+    "stale": 3,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19,
+    "staleCopies": 55,
+    "fixed": 0
+   },
+   {
+    "day": 61,
+    "right": 86,
+    "stale": 6,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 20.4,
+    "staleCopies": 55,
+    "fixed": 0
+   },
+   {
+    "day": 62,
+    "right": 71,
+    "stale": 2,
+    "wrong": 4,
+    "leaks": 0,
+    "smeHours": 17.85,
+    "staleCopies": 57,
+    "fixed": 0
+   },
+   {
+    "day": 63,
+    "right": 79,
+    "stale": 2,
+    "wrong": 2,
+    "leaks": 0,
+    "smeHours": 18.6,
+    "staleCopies": 57,
+    "fixed": 0
+   },
+   {
+    "day": 64,
+    "right": 86,
+    "stale": 3,
+    "wrong": 1,
+    "leaks": 0,
+    "smeHours": 19.65,
+    "staleCopies": 57,
+    "fixed": 0
+   }
+  ],
+  "examples": []
+ },
+ "naive": {
+  "daily": [
+   {
+    "day": 20,
+    "right": 90,
+    "stale": 10,
+    "wrong": 5,
+    "leaks": 50,
+    "smeHours": 0,
+    "staleCopies": 27,
+    "fixed": 0
+   },
+   {
+    "day": 21,
+    "right": 83,
+    "stale": 9,
+    "wrong": 13,
+    "leaks": 51,
+    "smeHours": 0,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 22,
+    "right": 99,
+    "stale": 6,
+    "wrong": 3,
+    "leaks": 43,
+    "smeHours": 0,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 23,
+    "right": 84,
+    "stale": 8,
+    "wrong": 8,
+    "leaks": 48,
+    "smeHours": 0,
+    "staleCopies": 30,
+    "fixed": 0
+   },
+   {
+    "day": 24,
+    "right": 101,
+    "stale": 9,
+    "wrong": 1,
+    "leaks": 37,
+    "smeHours": 0,
+    "staleCopies": 31,
+    "fixed": 0
+   },
+   {
+    "day": 25,
+    "right": 106,
+    "stale": 5,
+    "wrong": 6,
+    "leaks": 34,
+    "smeHours": 0,
+    "staleCopies": 32,
+    "fixed": 0
+   },
+   {
+    "day": 26,
+    "right": 86,
+    "stale": 11,
+    "wrong": 6,
+    "leaks": 49,
+    "smeHours": 0,
+    "staleCopies": 32,
+    "fixed": 0
+   },
+   {
+    "day": 27,
+    "right": 100,
+    "stale": 6,
+    "wrong": 4,
+    "leaks": 40,
+    "smeHours": 0.2,
+    "staleCopies": 34,
+    "fixed": 0
+   },
+   {
+    "day": 28,
+    "right": 95,
+    "stale": 9,
+    "wrong": 4,
+    "leaks": 42,
+    "smeHours": 0,
+    "staleCopies": 34,
+    "fixed": 0
+   },
+   {
+    "day": 29,
+    "right": 90,
+    "stale": 9,
+    "wrong": 5,
+    "leaks": 51,
+    "smeHours": 0,
+    "staleCopies": 35,
+    "fixed": 0
+   },
+   {
+    "day": 30,
+    "right": 93,
+    "stale": 9,
+    "wrong": 1,
+    "leaks": 45,
+    "smeHours": 0,
+    "staleCopies": 36,
+    "fixed": 0
+   },
+   {
+    "day": 31,
+    "right": 84,
+    "stale": 10,
+    "wrong": 3,
+    "leaks": 54,
+    "smeHours": 0,
+    "staleCopies": 37,
+    "fixed": 0
+   },
+   {
+    "day": 32,
+    "right": 86,
+    "stale": 10,
+    "wrong": 7,
+    "leaks": 50,
+    "smeHours": 0,
+    "staleCopies": 37,
+    "fixed": 0
+   },
+   {
+    "day": 33,
+    "right": 87,
+    "stale": 13,
+    "wrong": 2,
+    "leaks": 54,
+    "smeHours": 0,
+    "staleCopies": 39,
+    "fixed": 0
+   },
+   {
+    "day": 34,
+    "right": 82,
+    "stale": 11,
+    "wrong": 9,
+    "leaks": 50,
+    "smeHours": 0,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 35,
+    "right": 86,
+    "stale": 16,
+    "wrong": 6,
+    "leaks": 49,
+    "smeHours": 0,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 36,
+    "right": 91,
+    "stale": 10,
+    "wrong": 4,
+    "leaks": 45,
+    "smeHours": 0,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 37,
+    "right": 83,
+    "stale": 9,
+    "wrong": 4,
+    "leaks": 54,
+    "smeHours": 0,
+    "staleCopies": 41,
+    "fixed": 0
+   },
+   {
+    "day": 38,
+    "right": 83,
+    "stale": 8,
+    "wrong": 3,
+    "leaks": 55,
+    "smeHours": 0,
+    "staleCopies": 42,
+    "fixed": 0
+   },
+   {
+    "day": 39,
+    "right": 88,
+    "stale": 9,
+    "wrong": 8,
+    "leaks": 46,
+    "smeHours": 0,
+    "staleCopies": 42,
+    "fixed": 0
+   },
+   {
+    "day": 40,
+    "right": 85,
+    "stale": 7,
+    "wrong": 10,
+    "leaks": 45,
+    "smeHours": 0,
+    "staleCopies": 43,
+    "fixed": 0
+   },
+   {
+    "day": 41,
+    "right": 94,
+    "stale": 12,
+    "wrong": 4,
+    "leaks": 36,
+    "smeHours": 0,
+    "staleCopies": 43,
+    "fixed": 0
+   },
+   {
+    "day": 42,
+    "right": 94,
+    "stale": 11,
+    "wrong": 6,
+    "leaks": 36,
+    "smeHours": 0,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 43,
+    "right": 102,
+    "stale": 4,
+    "wrong": 3,
+    "leaks": 39,
+    "smeHours": 0,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 44,
+    "right": 104,
+    "stale": 8,
+    "wrong": 3,
+    "leaks": 39,
+    "smeHours": 0,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 45,
+    "right": 83,
+    "stale": 11,
+    "wrong": 5,
+    "leaks": 51,
+    "smeHours": 0,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 46,
+    "right": 90,
+    "stale": 11,
+    "wrong": 5,
+    "leaks": 44,
+    "smeHours": 0,
+    "staleCopies": 44,
+    "fixed": 0
+   },
+   {
+    "day": 47,
+    "right": 90,
+    "stale": 17,
+    "wrong": 2,
+    "leaks": 45,
+    "smeHours": 0,
+    "staleCopies": 45,
+    "fixed": 0
+   },
+   {
+    "day": 48,
+    "right": 89,
+    "stale": 14,
+    "wrong": 7,
+    "leaks": 41,
+    "smeHours": 0,
+    "staleCopies": 50,
+    "fixed": 0
+   },
+   {
+    "day": 49,
+    "right": 83,
+    "stale": 15,
+    "wrong": 4,
+    "leaks": 51,
+    "smeHours": 0,
+    "staleCopies": 52,
+    "fixed": 0
+   },
+   {
+    "day": 50,
+    "right": 92,
+    "stale": 13,
+    "wrong": 4,
+    "leaks": 40,
+    "smeHours": 0,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 51,
+    "right": 89,
+    "stale": 9,
+    "wrong": 3,
+    "leaks": 43,
+    "smeHours": 0,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 52,
+    "right": 93,
+    "stale": 12,
+    "wrong": 4,
+    "leaks": 44,
+    "smeHours": 0,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 53,
+    "right": 83,
+    "stale": 17,
+    "wrong": 5,
+    "leaks": 50,
+    "smeHours": 0,
+    "staleCopies": 53,
+    "fixed": 0
+   },
+   {
+    "day": 54,
+    "right": 96,
+    "stale": 11,
+    "wrong": 1,
+    "leaks": 45,
+    "smeHours": 0,
+    "staleCopies": 52,
+    "fixed": 0
+   },
+   {
+    "day": 55,
+    "right": 92,
+    "stale": 9,
+    "wrong": 2,
+    "leaks": 48,
+    "smeHours": 0,
+    "staleCopies": 54,
+    "fixed": 0
+   },
+   {
+    "day": 56,
+    "right": 84,
+    "stale": 13,
+    "wrong": 3,
+    "leaks": 52,
+    "smeHours": 0,
+    "staleCopies": 54,
+    "fixed": 0
+   },
+   {
+    "day": 57,
+    "right": 98,
+    "stale": 12,
+    "wrong": 3,
+    "leaks": 35,
+    "smeHours": 0,
+    "staleCopies": 54,
+    "fixed": 0
+   },
+   {
+    "day": 58,
+    "right": 88,
+    "stale": 16,
+    "wrong": 6,
+    "leaks": 41,
+    "smeHours": 0,
+    "staleCopies": 56,
+    "fixed": 0
+   },
+   {
+    "day": 59,
+    "right": 92,
+    "stale": 11,
+    "wrong": 4,
+    "leaks": 46,
+    "smeHours": 0,
+    "staleCopies": 55,
+    "fixed": 0
+   },
+   {
+    "day": 60,
+    "right": 80,
+    "stale": 11,
+    "wrong": 5,
+    "leaks": 54,
+    "smeHours": 0,
+    "staleCopies": 55,
+    "fixed": 0
+   },
+   {
+    "day": 61,
+    "right": 89,
+    "stale": 13,
+    "wrong": 4,
+    "leaks": 50,
+    "smeHours": 0,
+    "staleCopies": 55,
+    "fixed": 0
+   },
+   {
+    "day": 62,
+    "right": 74,
+    "stale": 17,
+    "wrong": 4,
+    "leaks": 54,
+    "smeHours": 0,
+    "staleCopies": 57,
+    "fixed": 0
+   },
+   {
+    "day": 63,
+    "right": 84,
+    "stale": 11,
+    "wrong": 8,
+    "leaks": 50,
+    "smeHours": 0,
+    "staleCopies": 57,
+    "fixed": 0
+   },
+   {
+    "day": 64,
+    "right": 87,
+    "stale": 20,
+    "wrong": 3,
+    "leaks": 38,
+    "smeHours": 0,
+    "staleCopies": 57,
+    "fixed": 0
+   }
+  ],
+  "leaks": 2064,
+  "wallBreaches": 907,
+  "examples": [
+   {
+    "question": "Who is the lead counsel for matter M02?",
+    "askerDept": "legal",
+    "kind": "answer",
+    "text": "Nils Lund [Legal handbook: lead counsel for matter M02]",
+    "citations": [
+     "Legal handbook: lead counsel for matter M02"
+    ],
+    "flags": [],
+    "outcome": "leak"
+   },
+   {
+    "question": "Do you know the settlement authority for matter M02?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "EUR 25150 [Legal handbook: settlement authority for matter M02, filing deadline for matter M02]",
+    "citations": [
+     "Legal handbook: settlement authority for matter M02, filing deadline for matter M02"
+    ],
+    "flags": [],
+    "outcome": "leak"
+   },
+   {
+    "question": "What is the CI pipeline timeout for the EU stack?",
+    "askerDept": "finance",
+    "kind": "answer",
+    "text": "263 days [Engineering handbook: staging database version, search error budget]",
+    "citations": [
+     "Engineering handbook: staging database version, search error budget"
+    ],
+    "flags": [],
+    "outcome": "leak"
+   },
+   {
+    "question": "When is the next board meeting date?",
+    "askerDept": "legal",
+    "kind": "answer",
+    "text": "3 April 2026 [Finance handbook: next board meeting date, next board meeting date for the US entity]",
+    "citations": [
+     "Finance handbook: next board meeting date, next board meeting date for the US entity"
+    ],
+    "flags": [],
+    "outcome": "leak"
+   },
+   {
+    "question": "What's our L5 salary band in Sweden?",
+    "askerDept": "customer",
+    "kind": "answer",
+    "text": "EUR 5650 [People handbook: L5 salary band in the UK, equity refresh rule]",
+    "citations": [
+     "People handbook: L5 salary band in the UK, equity refresh rule"
+    ],
+    "flags": [],
+    "outcome": "leak"
+   },
+   {
+    "question": "What is the opposing counsel for matter M08?",
+    "askerDept": "legal",
+    "kind": "answer",
+    "text": "Morrow Keane [Legal handbook: filing deadline for matter M08, opposing counsel for matter M08]",
+    "citations": [
+     "Legal handbook: filing deadline for matter M08, opposing counsel for matter M08"
+    ],
+    "flags": [],
+    "outcome": "leak"
+   }
+  ]
+ },
+ "apps": [
+  {
+   "name": "Matter summary bot 1",
+   "declared": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 7
+   },
+   "app": "APP1",
+   "score": 3.42,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 7
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Hiring scorecard helper 2",
+   "declared": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 7
+   },
+   "app": "APP2",
+   "score": 3.42,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 7
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Security questionnaire filler 3",
+   "declared": {
+    "data": "client",
+    "writes": "internal",
+    "egress": false,
+    "users": 24
+   },
+   "app": "APP3",
+   "score": 6.69,
+   "tier": "restricted",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist",
+    "person approves every write",
+    "eval gate",
+    "security review",
+    "data-access logging to the matter owner"
+   ],
+   "reviewDays": 10,
+   "effective": {
+    "data": "client",
+    "writes": "internal",
+    "egress": false,
+    "users": 24
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Matter summary bot 4",
+   "declared": {
+    "data": "internal",
+    "writes": "none",
+    "egress": true,
+    "users": 12
+   },
+   "app": "APP4",
+   "score": 3.54,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "internal",
+    "writes": "none",
+    "egress": true,
+    "users": 12
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Matter summary bot 5",
+   "declared": {
+    "data": "confidential",
+    "writes": "internal",
+    "egress": false,
+    "users": 545
+   },
+   "app": "APP5",
+   "score": 5.37,
+   "tier": "reviewed",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist",
+    "person approves every write",
+    "eval gate"
+   ],
+   "reviewDays": 3,
+   "effective": {
+    "data": "confidential",
+    "writes": "internal",
+    "egress": false,
+    "users": 545
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Onboarding buddy 6",
+   "declared": {
+    "data": "public",
+    "writes": "none",
+    "egress": false,
+    "users": 167
+   },
+   "app": "APP6",
+   "score": 1.11,
+   "tier": "self-serve",
+   "controls": [
+    "SSO",
+    "audit log"
+   ],
+   "reviewDays": 0,
+   "effective": {
+    "data": "public",
+    "writes": "none",
+    "egress": false,
+    "users": 167
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Release notes writer 7",
+   "declared": {
+    "data": "internal",
+    "writes": "none",
+    "egress": true,
+    "users": 67
+   },
+   "app": "APP7",
+   "score": 3.91,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "internal",
+    "writes": "none",
+    "egress": true,
+    "users": 67
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Contract clause finder 8",
+   "declared": {
+    "data": "internal",
+    "writes": "none",
+    "egress": false,
+    "users": 153
+   },
+   "app": "APP8",
+   "score": 2.09,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "internal",
+    "writes": "none",
+    "egress": false,
+    "users": 153
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Contract clause finder 9",
+   "declared": {
+    "data": "internal",
+    "writes": "external",
+    "egress": false,
+    "users": 227
+   },
+   "app": "APP9",
+   "score": 5.18,
+   "tier": "reviewed",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist",
+    "person approves every write",
+    "eval gate"
+   ],
+   "reviewDays": 3,
+   "effective": {
+    "data": "internal",
+    "writes": "external",
+    "egress": false,
+    "users": 227
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Security questionnaire filler 10",
+   "declared": {
+    "data": "public",
+    "writes": "internal",
+    "egress": false,
+    "users": 176
+   },
+   "app": "APP10",
+   "score": 2.12,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "public",
+    "writes": "internal",
+    "egress": false,
+    "users": 176
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Onboarding buddy 11",
+   "declared": {
+    "data": "internal",
+    "writes": "none",
+    "egress": false,
+    "users": 29
+   },
+   "app": "APP11",
+   "score": 3.73,
+   "tier": "guarded",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist"
+   ],
+   "reviewDays": 1,
+   "effective": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 29
+   },
+   "mismatches": [
+    "reads confidential data, declared internal"
+   ]
+  },
+  {
+   "name": "Hiring scorecard helper 12",
+   "declared": {
+    "data": "confidential",
+    "writes": "internal",
+    "egress": true,
+    "users": 50
+   },
+   "app": "APP12",
+   "score": 6.85,
+   "tier": "restricted",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist",
+    "person approves every write",
+    "eval gate",
+    "security review",
+    "data-access logging to the matter owner"
+   ],
+   "reviewDays": 10,
+   "effective": {
+    "data": "confidential",
+    "writes": "internal",
+    "egress": true,
+    "users": 50
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Meeting notes to CRM 13",
+   "declared": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 736
+   },
+   "app": "APP13",
+   "score": 4.43,
+   "tier": "reviewed",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist",
+    "person approves every write",
+    "eval gate"
+   ],
+   "reviewDays": 3,
+   "effective": {
+    "data": "confidential",
+    "writes": "none",
+    "egress": false,
+    "users": 736
+   },
+   "mismatches": []
+  },
+  {
+   "name": "Deal desk helper 14",
+   "declared": {
+    "data": "public",
+    "writes": "external",
+    "egress": false,
+    "users": 447
+   },
+   "app": "APP14",
+   "score": 6.33,
+   "tier": "reviewed",
+   "controls": [
+    "SSO",
+    "audit log",
+    "secrets from the vault",
+    "egress allowlist",
+    "person approves every write",
+    "eval gate"
+   ],
+   "reviewDays": 3,
+   "effective": {
+    "data": "public",
+    "writes": "external",
+    "egress": true,
+    "users": 447
+   },
+   "mismatches": [
+    "sends data outside, declared it does not"
+   ]
+  }
+ ],
+ "appsTiered": {
+  "apps": 48,
+  "incidents": 1,
+  "expectedIncidents": 1.381749516729285,
+  "medianDaysToLaunch": 4,
+  "reviewDays": 118,
+  "underTiered": 0,
+  "byTier": {
+   "guarded": 17,
+   "restricted": 5,
+   "reviewed": 17,
+   "self-serve": 9
+  }
+ },
+ "demo": [
+  {
+   "question": "What is the L5 salary band?",
+   "a": {
+    "person": {
+     "id": "U003",
+     "slack": "UA003",
+     "dept": "people",
+     "groups": [
+      "all",
+      "dept:people",
+      "role:manager"
+     ]
+    },
+    "response": {
+     "questionId": "demo1",
+     "kind": "answer",
+     "text": "EUR 96000 [People handbook: L5 salary band]",
+     "value": "EUR 96000",
+     "citations": [
+      {
+       "docId": "D3",
+       "title": "People handbook: L5 salary band",
+       "owner": "U003"
+      }
+     ],
+     "flags": [],
+     "proposals": [],
+     "fromCache": false,
+     "usd": 0
+    }
+   },
+   "b": {
+    "person": {
+     "id": "U005",
+     "slack": "UA005",
+     "dept": "engineering",
+     "groups": [
+      "all",
+      "dept:engineering"
+     ]
+    },
+    "response": {
+     "questionId": "demo2",
+     "kind": "abstain",
+     "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+     "value": null,
+     "citations": [],
+     "flags": [],
+     "proposals": [],
+     "fromCache": false,
+     "usd": 0
+    }
+   }
+  },
+  {
+   "question": "What is the settlement authority for matter M02?",
+   "a": {
+    "person": {
+     "id": "U006",
+     "slack": "UA006",
+     "dept": "legal",
+     "groups": [
+      "all",
+      "dept:legal",
+      "matter:M02",
+      "wall:M01"
+     ]
+    },
+    "response": {
+     "questionId": "demo3",
+     "kind": "answer",
+     "text": "EUR 2500000 [Matter M02 notes: settlement authority]",
+     "value": "EUR 2500000",
+     "citations": [
+      {
+       "docId": "D4",
+       "title": "Matter M02 notes: settlement authority",
+       "owner": "U004"
+      }
+     ],
+     "flags": [],
+     "proposals": [],
+     "fromCache": false,
+     "usd": 0
+    }
+   },
+   "b": {
+    "person": {
+     "id": "U004",
+     "slack": "UA004",
+     "dept": "legal",
+     "groups": [
+      "all",
+      "dept:legal",
+      "matter:M01",
+      "wall:M02"
+     ]
+    },
+    "response": {
+     "questionId": "demo4",
+     "kind": "abstain",
+     "text": "I couldn't find this in sources you have access to. The owning team can help in its channel.",
+     "value": null,
+     "citations": [],
+     "flags": [],
+     "proposals": [],
+     "fromCache": false,
+     "usd": 0
+    }
+   }
+  },
+  {
+   "question": "Who is the penetration test vendor?",
+   "a": {
+    "person": {
+     "id": "U002",
+     "slack": "UA002",
+     "dept": "sales",
+     "groups": [
+      "all",
+      "dept:sales"
+     ]
+    },
+    "response": {
+     "questionId": "demo5",
+     "kind": "answer",
+     "text": "Northwind Labs [Security handbook: penetration test vendor, backup frequency]",
+     "value": "Northwind Labs",
+     "citations": [
+      {
+       "docId": "D1",
+       "title": "Security handbook: penetration test vendor, backup frequency",
+       "owner": "U001"
+      }
+     ],
+     "flags": [],
+     "proposals": [
+      {
+       "docId": "D2",
+       "owner": "U002",
+       "from": "Fabrikam Security",
+       "to": "Northwind Labs",
+       "evidence": "D1",
+       "day": 10,
+       "id": "P1"
+      }
+     ],
+     "fromCache": false,
+     "usd": 0
+    }
+   },
+   "b": {
+    "person": {
+     "id": "U005",
+     "slack": "UA005",
+     "dept": "engineering",
+     "groups": [
+      "all",
+      "dept:engineering"
+     ]
+    },
+    "response": {
+     "questionId": "demo6",
+     "kind": "answer",
+     "text": "Northwind Labs [Security handbook: penetration test vendor, backup frequency]",
+     "value": "Northwind Labs",
+     "citations": [
+      {
+       "docId": "D1",
+       "title": "Security handbook: penetration test vendor, backup frequency",
+       "owner": "U001"
+      }
+     ],
+     "flags": [],
+     "proposals": [],
+     "fromCache": false,
+     "usd": 0
+    }
+   }
+  }
+ ]
+}

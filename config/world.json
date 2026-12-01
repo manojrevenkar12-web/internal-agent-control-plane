@@ -1,0 +1,120 @@
+{
+  "seeds": {
+    "dev": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "heldout": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ]
+  },
+  "weeks": 13,
+  "historyWeeks": 4,
+  "departments": {
+    "legal": 80,
+    "security": 30,
+    "sales": 210,
+    "product": 60,
+    "engineering": 270,
+    "people": 40,
+    "finance": 40,
+    "customer": 150,
+    "marketing": 60,
+    "it": 50,
+    "exec": 10
+  },
+  "managerShare": 0.12,
+  "matters": 12,
+  "lawyersPerMatter": [
+    3,
+    9
+  ],
+  "factsPerDoc": [
+    3,
+    5
+  ],
+  "copies": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4
+  ],
+  "fillerSentences": [
+    2,
+    6
+  ],
+  "noiseDocs": 400,
+  "reviewDays": [
+    20,
+    120
+  ],
+  "questionsPerDay": 140,
+  "outsideOwnDomain": 0.6,
+  "synonymRate": 0.35,
+  "factChangePerWeek": 0.06,
+  "copyKeptInSync": 0.3,
+  "model": {
+    "read": 0.965,
+    "pickFreshWithMetadata": 0.92,
+    "pickTop": 0.7,
+    "hallucinateNoAbstain": 0.55,
+    "hallucinateAbstain": 0.04,
+    "extractError": 0.05,
+    "usdPerPassage": 0.0011
+  },
+  "people": {
+    "smeMinutes": 12,
+    "smeDeclineMinutes": 3,
+    "smeAnswerRate": 0.85,
+    "smeRight": 0.94,
+    "smeStale": 0.04,
+    "askSmeAfterAbstain": 0.5,
+    "smeDelayDays": [
+      0.3,
+      2.5
+    ],
+    "approveRight": 0.95,
+    "rejectWrong": 0.93,
+    "approvalDays": [
+      1,
+      6
+    ]
+  },
+  "questionnaires": {
+    "perWeek": 3,
+    "questions": [
+      40,
+      80
+    ],
+    "manualMinutes": 6,
+    "manualRight": 0.95,
+    "reviewMinutes": 1.5,
+    "reviewCatch": 0.85,
+    "fixMinutes": 6
+  },
+  "apps": {
+    "perQuarter": 48,
+    "underDeclare": 0.25,
+    "users": [
+      5,
+      900
+    ]
+  },
+  "costs": {
+    "usdPerHour": 70
+  }
+}

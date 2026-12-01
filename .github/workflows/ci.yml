@@ -1,0 +1,47 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: service answers, refuses requests without identity, and the MCP server lists its tools
+        run: |
+          (npm run serve > /tmp/serve.log 2>&1 &) && sleep 4
+          curl -sf localhost:8740/health | grep -q '"ok":true'
+          curl -s -o /dev/null -w '%{http_code}' localhost:8740/ask -d '{"question":"x"}' | grep -q 401
+          curl -sf localhost:8740/ask -H 'x-person-id: U001' -d '{"question":"What is the backup frequency?"}' | tee /dev/stderr | grep -q 'every 6 hours'
+          echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | MCP_PERSON_ID=U005 timeout 10 npx tsx src/core/mcp.ts | grep -q search_knowledge
+  heldout-lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: standard library only, before any install
+        run: node scripts/lock.mjs
+  terraform:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: infra/terraform } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform fmt -check -recursive
+      - run: mkdir -p ../../dist && terraform init -backend=false -input=false
+      - run: terraform validate
+  ui:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: ui } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: ui/package-lock.json }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

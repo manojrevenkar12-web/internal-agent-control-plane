@@ -1,0 +1,132 @@
+{
+  "people": [
+    {
+      "id": "U001",
+      "slack": "UA001",
+      "dept": "security",
+      "groups": [
+        "all",
+        "dept:security"
+      ]
+    },
+    {
+      "id": "U002",
+      "slack": "UA002",
+      "dept": "sales",
+      "groups": [
+        "all",
+        "dept:sales"
+      ]
+    },
+    {
+      "id": "U003",
+      "slack": "UA003",
+      "dept": "people",
+      "groups": [
+        "all",
+        "dept:people",
+        "role:manager"
+      ]
+    },
+    {
+      "id": "U004",
+      "slack": "UA004",
+      "dept": "legal",
+      "groups": [
+        "all",
+        "dept:legal",
+        "matter:M01",
+        "wall:M02"
+      ]
+    },
+    {
+      "id": "U005",
+      "slack": "UA005",
+      "dept": "engineering",
+      "groups": [
+        "all",
+        "dept:engineering"
+      ]
+    },
+    {
+      "id": "U006",
+      "slack": "UA006",
+      "dept": "legal",
+      "groups": [
+        "all",
+        "dept:legal",
+        "matter:M02",
+        "wall:M01"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "D1",
+      "title": "Security handbook: penetration test vendor, backup frequency",
+      "domain": "security",
+      "owner": "U001",
+      "acl": {
+        "allow": [
+          "all"
+        ],
+        "deny": []
+      },
+      "canonical": true,
+      "updated": 0,
+      "reviewBy": 90,
+      "text": "Security handbook: penetration test vendor, backup frequency. The penetration test vendor is Northwind Labs. Backup frequency: every 6 hours. Ask in #security-help if something here looks wrong."
+    },
+    {
+      "id": "D2",
+      "title": "Sales FAQ: penetration test vendor",
+      "domain": "sales",
+      "owner": "U002",
+      "acl": {
+        "allow": [
+          "all"
+        ],
+        "deny": []
+      },
+      "canonical": false,
+      "updated": -40,
+      "reviewBy": 30,
+      "text": "Sales FAQ: penetration test vendor. The penetration test vendor is Fabrikam Security. Customers ask about this during security reviews."
+    },
+    {
+      "id": "D3",
+      "title": "People handbook: L5 salary band",
+      "domain": "people",
+      "owner": "U003",
+      "acl": {
+        "allow": [
+          "role:manager",
+          "dept:people"
+        ],
+        "deny": []
+      },
+      "canonical": true,
+      "updated": 0,
+      "reviewBy": 90,
+      "text": "People handbook: L5 salary band. The L5 salary band is EUR 96000. Exceptions need written approval from the page owner."
+    },
+    {
+      "id": "D4",
+      "title": "Matter M02 notes: settlement authority",
+      "domain": "legal",
+      "owner": "U004",
+      "acl": {
+        "allow": [
+          "matter:M02"
+        ],
+        "deny": [
+          "wall:M02"
+        ]
+      },
+      "canonical": true,
+      "updated": 0,
+      "reviewBy": 30,
+      "text": "Matter M02 notes: settlement authority. The settlement authority for matter M02 is EUR 2500000."
+    }
+  ]
+}

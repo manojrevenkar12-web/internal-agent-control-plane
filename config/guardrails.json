@@ -1,0 +1,106 @@
+{
+  "apis": {
+    "slack.read": {
+      "data": "internal"
+    },
+    "slack.post": {
+      "writes": "internal"
+    },
+    "notion.read": {
+      "data": "internal"
+    },
+    "notion.write": {
+      "writes": "internal"
+    },
+    "gdrive.read": {
+      "data": "confidential"
+    },
+    "hris.read": {
+      "data": "confidential"
+    },
+    "salesforce.read": {
+      "data": "confidential"
+    },
+    "salesforce.write": {
+      "writes": "external"
+    },
+    "matters.read": {
+      "data": "client"
+    },
+    "email.send": {
+      "writes": "external",
+      "egress": true
+    },
+    "http.external": {
+      "egress": true
+    },
+    "llm.anthropic": {
+      "egress": true
+    }
+  },
+  "weights": {
+    "data": {
+      "public": 0,
+      "internal": 1,
+      "confidential": 3,
+      "client": 5
+    },
+    "writes": {
+      "none": 0,
+      "internal": 1,
+      "external": 3
+    },
+    "egress": 2,
+    "perDecadeUsers": 0.5
+  },
+  "tiers": [
+    {
+      "name": "self-serve",
+      "min": 0,
+      "controls": [
+        "SSO",
+        "audit log"
+      ],
+      "reviewDays": 0
+    },
+    {
+      "name": "guarded",
+      "min": 2,
+      "controls": [
+        "SSO",
+        "audit log",
+        "secrets from the vault",
+        "egress allowlist"
+      ],
+      "reviewDays": 1
+    },
+    {
+      "name": "reviewed",
+      "min": 4,
+      "controls": [
+        "SSO",
+        "audit log",
+        "secrets from the vault",
+        "egress allowlist",
+        "person approves every write",
+        "eval gate"
+      ],
+      "reviewDays": 3
+    },
+    {
+      "name": "restricted",
+      "min": 6.5,
+      "controls": [
+        "SSO",
+        "audit log",
+        "secrets from the vault",
+        "egress allowlist",
+        "person approves every write",
+        "eval gate",
+        "security review",
+        "data-access logging to the matter owner"
+      ],
+      "reviewDays": 10
+    }
+  ]
+}
